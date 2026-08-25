@@ -1,0 +1,7 @@
+chromadb
+docling
+python-dotenv
+sentence-transformers
+streamlit
+transformers
+torch
